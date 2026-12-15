@@ -13,5 +13,5 @@
   <img src="https://raw.githubusercontent.com/ampl-app/.github/main/profile/screenshots/5.webp" width="150" alt="Занимайтесь даже без интернета">
 </p>
 
-- Сайт — [forma-one.ru](https://forma-one.ru/)
+- Сайт — [amplifit.ru](https://amplifit.ru/)
 - Сообщество — [t.me/forma_one_chat](https://t.me/forma_one_chat)
